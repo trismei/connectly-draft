@@ -156,12 +156,6 @@ The application uses the following core entities defined in the Drizzle schema:
 - Connection via DATABASE_URL environment variable
 - Configured in `drizzle.config.ts`
 
-**Replit-Specific Integrations**:
-- `@replit/vite-plugin-runtime-error-modal`: Development error overlay
-- `@replit/vite-plugin-cartographer`: Code navigation enhancement
-- `@replit/vite-plugin-dev-banner`: Development mode indicator
-- Conditional loading based on REPL_ID environment variable
-
 ### UI Component Libraries
 
 - **Radix UI**: Comprehensive suite of unstyled, accessible component primitives (~25 packages)
